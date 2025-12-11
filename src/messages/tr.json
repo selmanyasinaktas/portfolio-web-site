@@ -1,0 +1,217 @@
+{
+  "navigation": {
+    "home": "Anasayfa",
+    "about": "Hakkımda",
+    "projects": "Projeler",
+    "articles": "Makaleler",
+    "contact": "İletişim"
+  },
+  "home": {
+    "hero": {
+      "welcome": "Portfolyoma Hoş Geldiniz",
+      "greeting": "Merhaba, Ben Yasin",
+      "role1": "Jr. Full Stack Geliştirici",
+      "role2": "Jr. DevOps Mühendisi",
+      "description": "Yenilikçi web çözümleri ve güvenli sistemler geliştiriyorum. Modern teknolojiler kullanarak kullanıcı dostu uygulamalar tasarlıyorum.",
+      "contactButton": "İletişime Geç",
+      "projectsButton": "Projelerimi Gör"
+    },
+    "features": {
+      "title": "Neler Yapıyorum?",
+      "development": {
+        "title": "Web Geliştirme",
+        "description": "Modern teknolojiler kullanarak web uygulamaları geliştiriyorum"
+      },
+      "tools": {
+        "title": "Teknoloji Yığını",
+        "description": "Next.js, React, Node.js ve daha fazlası ile çalışıyorum"
+      },
+      "projects": {
+        "title": "Projeler",
+        "description": "Yaratıcı ve yenilikçi projeler geliştiriyorum"
+      }
+    },
+    "projects": {
+      "title": "Projelerim",
+      "description": "İşte bazı öne çıkan projelerim",
+      "project1": {
+        "title": "E-Randevu Platformu",
+        "description": "Modern ve kullanıcı dostu bir e-randevu platformu",
+        "tags": ["Vue", "Tailwind CSS", "Bootstrap", "Asp.Net", "PostgreSQL"]
+      },
+      "project2": {
+        "title": "Question Solver",
+        "description": "Fotoğraf veya metin üzerinden algılanan soru veya soruları çözen Gemini destekli uygulama",
+        "tags": ["Vue", "Tailwind CSS", "Asp.Net Core", "PostgreSQL"]
+      },
+      "project3": {
+        "title": "Portfolyo Web Sitesi",
+        "description": "Kişisel portfolyo web sitesi",
+        "tags": ["Angular"]
+      }
+    },
+    "skills": {
+      "title": "Yeteneklerim",
+      "description": "Teknik becerilerim ve uzmanlık alanlarım"
+    },
+    "contact": {
+      "title": "İletişime Geç",
+      "description": "Benimle iletişime geçmek için tıklayın",
+      "cta": "E-posta Gönder"
+    },
+    "articles": {
+      "title": "Makalelerim",
+      "description": "Teknoloji ve yazılım hakkında düşüncelerim",
+      "categories": {
+        "all": "Tümü",
+        "webDev": "Web Geliştirme",
+        "security": "Güvenlik",
+        "design": "Tasarım"
+      },
+      "readMore": "Devamını Oku",
+      "posts": {
+        "post1": {
+          "title": "MVC (Model-View-Controller) Nedir? — Yazılım Geliştirmede Modülerliğin Gücü",
+          "description": "Günümüz yazılım dünyasında başarılı projelerin temelinde doğru mimari seçimi yer alır. Bu mimarilerden biri olan Model-View-Controller (MVC), özellikle web uygulamaları ve büyük projelerde yaygın şekilde tercih edilen bir tasarım desenidir.",
+          "category": "webDev",
+          "date": "2024-10-19",
+          "link": "https://medium.com/@selmanyasin/mvc-model-view-controller-nedir-yaz%C4%B1l%C4%B1m-geli%C5%9Ftirmede-mod%C3%BClerli%C4%9Fin-g%C3%BCc%C3%BC-dbd6162159a4"
+        },
+        "post2": {
+          "title": "ASP.NET Core Web API ile İlk Projemiz — Adım Adım Rehber",
+          "description": "Bu makale, ASP.NET Core Web API kullanarak basit bir API oluşturmayı öğrenmek isteyenler için hazırlanmıştır.",
+          "category": "webDev",
+          "date": "2024-10-19",
+          "link": "https://medium.com/@selmanyasin/asp-net-core-web-api-ile-i%CC%87lk-projemiz-ad%C4%B1m-ad%C4%B1m-rehber-7df7ee7dbd6a"
+        },
+        "post3": {
+          "title": "RESTful API'ler: Modern Uygulamaların Kalbi",
+          "description": "Günümüz yazılım dünyasında, uygulamalar arasındaki veri alışverişinin en popüler yollarından biri API'lerdir.",
+          "category": "webDev",
+          "date": "2024-10-20",
+          "link": "https://medium.com/@selmanyasin/restful-apiler-modern-uygulamalar%C4%B1n-kalbi-f34cde3f6de2"
+        },
+        "post4": {
+          "title": "Agile Yazılım Geliştirme: Yeni Başlayanlar İçin Bir Rehber",
+          "description": "Günümüz yazılım geliştirme dünyasında, Agile (Çevik) metodolojisi, takımların değişen gereksinimlere hızlı bir şekilde uyum sağlamasını sağlar.",
+          "category": "webDev",
+          "date": "2024-10-20",
+          "link": "https://medium.com/@selmanyasin/agile-yaz%C4%B1l%C4%B1m-geli%C5%9Ftirme-yeni-ba%C5%9Flayanlar-i%CC%87%C3%A7in-bir-rehber-6104c568ef81"
+        },
+        "post5": {
+          "title": "Nesne Yönelimli Programlama (OOP) Nedir? Temel Kavramlar ve Uygulamalar",
+          "description": "Nesne Yönelimli Programlama (OOP), yazılım geliştirme dünyasında en yaygın kullanılan yaklaşımlardan biridir.",
+          "category": "webDev",
+          "date": "2024-10-21",
+          "link": "https://medium.com/@selmanyasin/nesne-y%C3%B6nelimli-programlama-oop-nedir-temel-kavramlar-ve-uygulamalar-ddab02121165"
+        }
+      }
+    }
+  },
+  "projects": {
+    "pageTitle": "Projelerim",
+    "pageDescription": "Geliştirdiğim projeleri inceleyin.",
+    "viewDemo": "Demo",
+    "viewCode": "Kaynak Kod"
+  },
+  "articles": {
+    "pageTitle": "Makalelerim",
+    "pageDescription": "Medium üzerinde yayınladığım makalelerimi keşfedin."
+  },
+  "contact": {
+    "title": "İletişim",
+    "description": "Bana ulaşmak veya herhangi bir sorunuz için aşağıdaki formu doldurabilir ya da sosyal medya bağlantıları üzerinden iletişim kurabilirsiniz.",
+    "form": {
+      "name": "Adınız",
+      "namePlaceholder": "Adınızı girin",
+      "email": "E-posta",
+      "emailPlaceholder": "E-posta adresinizi girin",
+      "message": "Mesajınız",
+      "messagePlaceholder": "Mesajınızı yazın",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağım.",
+      "error": "Bir hata oluştu. Lütfen daha sonra tekrar deneyin veya doğrudan e-posta gönderin."
+    },
+    "social": {
+      "title": "Sosyal Medya",
+      "availability": "Genellikle 24 saat içinde yanıt veriyorum. Acil durumlar için doğrudan e-posta gönderebilirsiniz."
+    }
+  },
+  "about": {
+    "title": "Hakkımda",
+    "subtitle": "Modern web teknolojileri ve Full Stack Development alanında kendimi geliştirmeye çalışıyorum.",
+    "experience": {
+      "title": "Deneyim",
+      "present": "Günümüz",
+      "position1": "Jr. Full Stack Geliştirici",
+      "position2": "Jr. Frontend Geliştirici",
+      "company1": "Koçtim Holding",
+      "company2": "Kırklareli Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi",
+      "description1": "Modern web uygulamaları geliştirme, mikroservis mimarileri tasarlama ve uygulama güvenliği",
+      "description2": "Modern uzaktan eğitim web uygulamaları tasarımı ve geliştirilmesi."
+    },
+    "education": {
+      "title": "Eğitim",
+      "degree": "Bilgisayar Mühendisliği",
+      "university": "Necmettin Erbakan Üniversitesi",
+      "period": "2020-2024",
+      "description": "Algoritmalar, veri yapıları, yazılım mühendisliği ve bilgisayar ağları konularında kapsamlı eğitim"
+    },
+    "skills": {
+      "title": "Yetenekler",
+      "technicalTitle": "Teknik Yetenekler",
+      "softTitle": "Kişisel Yetenekler",
+      "problemSolving": "Problem Çözme",
+      "teamWork": "Takım Çalışması",
+      "communication": "İletişim",
+      "projectManagement": "Proje Yönetimi"
+    },
+    "certifications": {
+      "title": "Sertifikalar",
+      "certification1": {
+        "name": "HTML5, CSS ve JS ile Web Geliştirme",
+        "issuer": "BTK Akademi",
+        "date": "2022"
+      },
+      "certification2": {
+        "name": "PostgreSQL",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification3": {
+        "name": "Vue.js",
+        "issuer": "BTK Akademi",
+        "date": "2024"
+      },
+      "certification4": {
+        "name": "Vue.js ile Web Geliştirme",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification5": {
+        "name": "Angular",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification6": {
+        "name": "B2 İngilizce",
+        "issuer": "BTK Akademi",
+        "date": "2024"
+      },
+      "certification7": {
+        "name": "Node.js ile Web Programlama",
+        "issuer": "BTK Akademi",
+        "date": "2024"
+      },
+      "certification8": {
+        "name": "Azure DevOps",
+        "issuer": "Udemy",
+        "date": "2024"
+      }
+    }
+  },
+  "footer": {
+    "name": "Selman Yasin Aktas"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "articles": "Articles",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "welcome": "Welcome to My Portfolio",
+      "greeting": "Hi, I'm Yasin",
+      "role1": "Jr. Full Stack Developer",
+      "role2": "Jr. DevOps Engineer",
+      "description": "I develop innovative web solutions and secure systems. I design user-friendly applications using modern technologies.",
+      "contactButton": "Get in Touch",
+      "projectsButton": "View My Projects"
+    },
+    "features": {
+      "title": "What Do I Do?",
+      "development": {
+        "title": "Web Development",
+        "description": "I develop web applications using modern technologies."
+      },
+      "tools": {
+        "title": "Tech Stack",
+        "description": "I work with Next.js, React, Node.js, and more."
+      },
+      "projects": {
+        "title": "Projects",
+        "description": "I create innovative and creative projects."
+      }
+    },
+    "projects": {
+      "title": "My Projects",
+      "description": "Here are some of my featured projects",
+      "project1": {
+        "title": "E-Appointment Platform",
+        "description": "A modern and user-friendly e-appointment platform",
+        "tags": ["Vue", "Tailwind CSS", "Bootstrap", "Asp.Net", "PostgreSQL"]
+      },
+      "project2": {
+        "title": "Question Solver",
+        "description": "A Gemini-powered application that solves questions detected from photos or text",
+        "tags": ["Vue", "Tailwind CSS", "Asp.Net Core", "PostgreSQL"]
+      },
+      "project3": {
+        "title": "Portfolio Website",
+        "description": "Personal portfolio website",
+        "tags": ["Angular"]
+      }
+    },
+    "skills": {
+      "title": "My Skills",
+      "description": "My technical skills and areas of expertise"
+    },
+    "contact": {
+      "title": "Get in Touch",
+      "description": "Click to contact me",
+      "cta": "Send an Email"
+    },
+    "articles": {
+      "title": "My Articles",
+      "description": "My thoughts on technology and software development",
+      "categories": {
+        "all": "All",
+        "webDev": "Web Development",
+        "security": "Security",
+        "design": "Design"
+      },
+      "readMore": "Read More",
+      "posts": {
+        "post1": {
+          "title": "What is MVC (Model-View-Controller)? — The Power of Modularity in Software Development",
+          "description": "In today's software world, a project's success often depends on selecting the right architecture. MVC is one of the most widely used patterns.",
+          "category": "webDev",
+          "date": "2024-10-19",
+          "link": "https://medium.com/@selmanyasin/what-is-mvc-model-view-controller-the-power-of-modularity-in-software-development-8311ed04a0fa"
+        },
+        "post2": {
+          "title": "RESTful APIs: The Heart of Modern Applications",
+          "description": "In today's software world, one of the most popular ways for applications to exchange data is through APIs.",
+          "category": "webDev",
+          "date": "2024-10-20",
+          "link": "https://medium.com/@selmanyasin/restful-apis-the-heart-of-modern-applications-6d3b223b2505"
+        },
+        "post3": {
+          "title": "Agile Software Development: A Beginner's Guide",
+          "description": "In today's fast-paced software development world, Agile has become a popular methodology that allows teams to adapt quickly.",
+          "category": "webDev",
+          "date": "2024-10-20",
+          "link": "https://medium.com/@selmanyasin/agile-software-development-a-beginners-guide-7d09be1b4ff6"
+        },
+        "post4": {
+          "title": "What is Object-Oriented Programming (OOP)? Key Concepts and Applications",
+          "description": "Object-Oriented Programming (OOP) is one of the most widely used approaches in software development.",
+          "category": "webDev",
+          "date": "2024-10-21",
+          "link": "https://medium.com/@selmanyasin/what-is-object-oriented-programming-oop-key-concepts-and-applications-48fdfdf5f93d"
+        }
+      }
+    }
+  },
+  "projects": {
+    "pageTitle": "My Projects",
+    "pageDescription": "Explore the projects I've developed.",
+    "viewDemo": "Demo",
+    "viewCode": "Source Code"
+  },
+  "articles": {
+    "pageTitle": "My Articles",
+    "pageDescription": "Discover my articles published on Medium."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Fill out the form below to get in touch with me, or reach out through social media links.",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email address",
+      "message": "Your Message",
+      "messagePlaceholder": "Write your message",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Your message has been sent successfully! I'll get back to you as soon as possible.",
+      "error": "An error occurred. Please try again later or send an email directly."
+    },
+    "social": {
+      "title": "Social Media",
+      "availability": "I usually respond within 24 hours. For urgent matters, you can send an email directly."
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "I am working to improve myself in modern web technologies and Full Stack Development.",
+    "experience": {
+      "title": "Experience",
+      "present": "Present",
+      "position1": "Jr. Full Stack Developer",
+      "position2": "Jr. Frontend Developer",
+      "company1": "Koctim Holding",
+      "company2": "Kırklareli University Distance Education Application and Research Center",
+      "description1": "Developing modern web applications, designing microservice architectures, and ensuring application security.",
+      "description2": "Designing and developing modern remote education web applications."
+    },
+    "education": {
+      "title": "Education",
+      "degree": "Computer Engineering",
+      "university": "Necmettin Erbakan University",
+      "period": "2020-2024",
+      "description": "Comprehensive training in algorithms, data structures, software engineering, and computer networks."
+    },
+    "skills": {
+      "title": "Skills",
+      "technicalTitle": "Technical Skills",
+      "softTitle": "Soft Skills",
+      "problemSolving": "Problem Solving",
+      "teamWork": "Teamwork",
+      "communication": "Communication",
+      "projectManagement": "Project Management"
+    },
+    "certifications": {
+      "title": "Certifications",
+      "certification1": {
+        "name": "Web Development with HTML5, CSS, and JS",
+        "issuer": "BTK Academy",
+        "date": "2022"
+      },
+      "certification2": {
+        "name": "PostgreSQL",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification3": {
+        "name": "Vue.js",
+        "issuer": "BTK Academy",
+        "date": "2024"
+      },
+      "certification4": {
+        "name": "Web Development with Vue.js",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification5": {
+        "name": "Angular",
+        "issuer": "Udemy",
+        "date": "2024"
+      },
+      "certification6": {
+        "name": "B2 English",
+        "issuer": "BTK Academy",
+        "date": "2024"
+      },
+      "certification7": {
+        "name": "Web Programming with Node.js",
+        "issuer": "BTK Academy",
+        "date": "2024"
+      },
+      "certification8": {
+        "name": "Azure DevOps",
+        "issuer": "Udemy",
+        "date": "2024"
+      }
+    }
+  },
+  "footer": {
+    "name": "Selman Yasin Aktas"
+  }
+}

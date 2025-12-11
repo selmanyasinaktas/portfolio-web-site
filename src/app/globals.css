@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'aos/dist/aos.css';
+@import 'animate.css';
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+@import 'swiper/css/effect-coverflow';
+
+/* Dark mode için özel renkler */
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 240, 240, 240;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 10, 10, 20;
+    --background-end-rgb: 20, 20, 40;
+  }
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent dark:bg-blue-950 ;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-blue-500 dark:bg-blue-600;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-blue-600 dark:bg-blue-500;
+}
+
+/* Custom Utilities */
+.hover-lift {
+  @apply transition-transform duration-300 hover:-translate-y-1;
+}
+
+.hover-glow {
+  @apply transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/25 dark:hover:shadow-blue-400/25;
+}
+
+.glass-card {
+  @apply bg-white/90 dark:bg-gray-900/90 backdrop-blur-lg rounded-xl shadow-xl border border-gray-200/50 dark:border-gray-800/50;
+}
+
+/* Gradient Text */
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-600 dark:from-blue-400 dark:via-blue-300 dark:to-indigo-400;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradient 8s ease infinite;
+}
+
+/* Swiper Customization */
+.swiper {
+  padding: 2rem 0 !important;
+}
+
+.swiper-slide {
+  transition: transform 0.3s;
+}
+
+.swiper-slide-active {
+  transform: scale(1.05);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  @apply text-blue-500 dark:text-blue-400 bg-white dark:bg-gray-900 w-10 h-10 rounded-full shadow-lg !important;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 1.2rem !important;
+}
+
+.swiper-pagination-bullet {
+  @apply bg-blue-500 dark:bg-blue-400 !important;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-blue-600 dark:bg-blue-500 !important;
+}
+
+/* Dark mode adjustments */
+.dark .swiper-button-next,
+.dark .swiper-button-prev {
+  @apply bg-gray-900 text-blue-400 border border-gray-800;
+}
+
+/* Custom Animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Gradient Backgrounds */
+.bg-gradient-dark {
+  background: linear-gradient(to bottom right, #1a1a2e, #16213e, #1a1a2e);
+}
+
+.bg-gradient-light {
+  background: linear-gradient(to bottom right, #f8fafc, #f1f5f9, #f8fafc);
+}
+
+.flip-card{
+  perspective: 1000px;
+}
+
+.flip-card-inner{
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card-front,
+.flip-card-back{
+  backface-visibility: hidden;
+  position: absolute;
+}
+
+.flip-card-back{
+  transform: rotateY(180deg);
+}
